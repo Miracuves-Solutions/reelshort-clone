@@ -3,7 +3,7 @@
 [![Live Demo](https://img.shields.io/badge/Live_Demo-Try_Now-e8344f?style=for-the-badge)](https://mxreelshort.mimeld.com)
 [![Website](https://img.shields.io/badge/Solution_Page-miracuves.com-0b0b10?style=for-the-badge)](https://miracuves.com/reelshort-clone/)
 [![Delivery](https://img.shields.io/badge/Go_Live-6_Working_Days-2ecc8f?style=for-the-badge)](https://miracuves.com/reelshort-clone/#pricing)
-[![Support](https://img.shields.io/badge/Support-60_Days_+_12mo_Updates-blue?style=for-the-badge)](https://miracuves.com/facts/)
+[![Support](https://img.shields.io/badge/Support-60_Days_+_12mo_Updates-blue?style=for-the-badge)](https://miracuves.com/reelshort-clone/#included)
 
 **MXReelShort** is a production-ready, white-label Reelshort clone: a complete short-video social platform with creator studio, monetization, and admin moderation — delivered with **100% source code ownership** in **6 working days**.
 
@@ -80,10 +80,10 @@ Custom short-video platforms run $100k–$500k and 6–10 months. A proven white
 ## 📚 Resources
 
 - 📖 [Reelshort Clone — Full Solution Page](https://miracuves.com/reelshort-clone) (features, pricing, demos, FAQ)
-- 💰 [How Much Does a Short-Video App Cost in 2026?](https://miracuves.com/reelshort-clone#pricing) pricing breakdown & what's included
-- 📝 [Best Reelshort Clone Script in 2026](https://miracuves.com/reelshort-clone/blog/) features, pricing & launch guide
-- 🧠 [Why Vertical Video Beats Horizontal for the Next Decade](https://miracuves.com/reelshort-clone/blog/) lessons from TikTok & Reels
-- ✅ [Miracuves Facts & Claims Ledger](https://miracuves.com/reelshort-clone/facts/) every claim we make, verified
+- 💰 [How Much Does a Short-Video App Cost in 2026?](https://miracuves.com/reelshort-clone#features) pricing breakdown & what's included
+- 📝 [Best Reelshort Clone Script in 2026](https://miracuves.com/reelshort-clone#features) features, pricing & launch guide
+- 🧠 [Why Vertical Video Beats Horizontal for the Next Decade](https://miracuves.com/reelshort-clone#features) lessons from TikTok & Reels
+- ✅ [Miracuves Facts & Claims Ledger](https://miracuves.com/reelshort-clone#faq) every claim we make, verified
 
 ## 🏢 About Miracuves
 
